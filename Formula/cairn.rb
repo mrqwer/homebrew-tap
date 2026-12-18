@@ -2,27 +2,27 @@
 class Cairn < Formula
   desc "Every AI agent conversation and project, in a terminal UI and a browser"
   homepage "https://github.com/mrqwer/cairn"
-  version "3.1.0"
+  version "4.0.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mrqwer/cairn/releases/download/v3.1.0/cairn_darwin_arm64.tar.gz"
-      sha256 "8a85aa0ae6e8831b416501170370a31f369e30bd550ab01ad61782d1eaa91d99"
+      url "https://github.com/mrqwer/cairn/releases/download/v4.0.0/cairn_darwin_arm64.tar.gz"
+      sha256 "287137f9d8774af41919e64557dedf264c6067c904bc4f41d3c3ab84f5be9539"
     end
     on_intel do
-      url "https://github.com/mrqwer/cairn/releases/download/v3.1.0/cairn_darwin_amd64.tar.gz"
-      sha256 "3ad710f6240de85f65590e241051f0aa65028fedb890ba741db59ace31011a8c"
+      url "https://github.com/mrqwer/cairn/releases/download/v4.0.0/cairn_darwin_amd64.tar.gz"
+      sha256 "e336d17560c1d0bfa9516d648f1ddd744486a618ab65233fe730d891397a8129"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mrqwer/cairn/releases/download/v3.1.0/cairn_linux_arm64.tar.gz"
-      sha256 "40ebf9c8ca63ac73ecb983bd0f0dcc1c654d25ca65834033405151f657fdbec7"
+      url "https://github.com/mrqwer/cairn/releases/download/v4.0.0/cairn_linux_arm64.tar.gz"
+      sha256 "afea53755d786bc8a443d2113909f5fd68cf46edfaaa625114ba77f73713d4bc"
     end
     on_intel do
-      url "https://github.com/mrqwer/cairn/releases/download/v3.1.0/cairn_linux_amd64.tar.gz"
-      sha256 "58430014e7f440366ffece90f76e95a31e065cae5204a7204480b3b84d1ede21"
+      url "https://github.com/mrqwer/cairn/releases/download/v4.0.0/cairn_linux_amd64.tar.gz"
+      sha256 "e09e3247e5547beefe6be64e4d88c19b4f9fcaa0891bd0078a766a6a09ab752d"
     end
   end
 
